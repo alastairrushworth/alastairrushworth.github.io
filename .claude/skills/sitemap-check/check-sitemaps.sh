@@ -4,7 +4,7 @@
 # sub-component served under the site's single host.
 #
 # The domain hosts several independent project sites (separate repos) under one
-# host, e.g. /stockscreen, /bootstrapfounders, /elements, /meditation, /inspectdf.
+# host, e.g. /stockscreen, /elements, /meditation, /inspectdf.
 # Because robots.txt is only honoured at the host ROOT, one root robots.txt + one
 # root sitemap index must make all of them discoverable. This script verifies that.
 #

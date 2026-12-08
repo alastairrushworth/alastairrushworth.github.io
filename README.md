@@ -8,7 +8,6 @@ own custom domain are published alongside it at `alastairrushworth.github.io/<re
 
 ```
 index.html        # the homepage (HTML + inline CSS, monospace dark theme)
-recipes/index.html# a few recipes
 favicon.svg       # site icon
 .nojekyll         # serve files as-is (don't run Jekyll)
 .github/workflows/deploy.yml  # deploy to Pages via GitHub Actions
@@ -17,7 +16,6 @@ favicon.svg       # site icon
 ## Editing
 
 - **Projects:** copy a `<li><a class="row">…</a></li>` block in `index.html`.
-- **Recipes:** edit `recipes/index.html` (or add a new `<section id="…">`).
 
 ## Deploy
 

@@ -1,6 +1,6 @@
 ---
 name: sitemap-check
-description: Audit sitemap.xml and robots.txt discoverability across every sub-component served under alastairrushworth.com (the root user-site plus the separate project sites — /stockscreen, /bootstrapfounders, /elements, /meditation, /inspectdf, /recipes, etc.). Use when reviewing SEO/crawlability, after adding or renaming a sub-site, after editing any sitemap, or to verify the root robots.txt advertises every site's sitemap. Reports missing/unaggregated sitemaps, relative <loc> bugs, redirect hops, and orphaned sub-sites.
+description: Audit sitemap.xml and robots.txt discoverability across every sub-component served under alastairrushworth.com (the root user-site plus the separate project sites — /stockscreen, /elements, /meditation, /inspectdf, etc.). Use when reviewing SEO/crawlability, after adding or renaming a sub-site, after editing any sitemap, or to verify the root robots.txt advertises every site's sitemap. Reports missing/unaggregated sitemaps, relative <loc> bugs, redirect hops, and orphaned sub-sites.
 ---
 
 # sitemap-check
